@@ -1,0 +1,9 @@
+
+# Telegram credentials
+.telegram_config
+
+# Temporary files
+*.tmp
+
+# Local test files
+test_notification.sh
